@@ -97,15 +97,6 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a
-                  href="tel:+917540015522"
-                  className="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2"
-                >
-                  <Phone className="w-4 h-4 text-primary" />
-                  <span>+91-7540015522</span>
-                </a>
-              </li>
-              <li>
                 <div className="text-on-surface-variant flex items-center gap-2 text-xs">
                   <MapPin className="w-4 h-4 text-primary shrink-0" />
                   <span>Mumbai, India (Open to Remote / Relocation)</span>

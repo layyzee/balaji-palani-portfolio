@@ -56,7 +56,7 @@ export default function HomePage() {
               </h1>
 
               <p className="font-body text-base sm:text-lg text-on-surface-variant leading-relaxed max-w-2xl font-light">
-                Certified Senior Scrum Master (<strong>CSM®</strong>, <strong>SAFe® 6 SSM</strong>) with <strong>7+ years of IT experience</strong>, combining 4+ years of dedicated Agile delivery leadership with a strong technical foundation in software engineering (React.js, AWS, REST APIs). Proven track record orchestrating cross-functional squads (up to 25+ engineers) across BFSI, FinTech, and Telecom domains.
+                Certified Senior Scrum Master (<strong>CSM®</strong>, <strong>SAFe® 6 SSM</strong>) with <strong>7+ years of IT experience</strong>, combining 4+ years of dedicated Agile delivery leadership with a strong technical foundation in software engineering (React.js, AWS, REST APIs). Proven track record orchestrating cross-functional squads (multiple squads) across BFSI, FinTech, and Telecom domains.
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -81,10 +81,6 @@ export default function HomePage() {
                 <a href="mailto:balajinia@gmail.com" className="flex items-center gap-1.5 hover:text-primary transition-colors">
                   <Mail className="w-4 h-4 text-primary" />
                   balajinia@gmail.com
-                </a>
-                <a href="tel:+917540015522" className="flex items-center gap-1.5 hover:text-primary transition-colors">
-                  <Phone className="w-4 h-4 text-primary" />
-                  +91-7540015522
                 </a>
                 <a
                   href="https://linkedin.com/in/balajipalani92"
@@ -115,12 +111,12 @@ export default function HomePage() {
                   <div className="p-3 bg-surface-container-lowest rounded-lg shadow-sm">
                     <div className="text-xs font-label text-on-surface-variant">Scrum Alliance</div>
                     <div className="font-headline font-semibold text-base text-on-surface mt-0.5">CSM® Certified</div>
-                    <div className="text-[11px] text-tertiary mt-1 font-label">Credential ID: 2022</div>
+                    <div className="text-[11px] text-tertiary mt-1 font-label">Certified</div>
                   </div>
                   <div className="p-3 bg-surface-container-lowest rounded-lg shadow-sm">
                     <div className="text-xs font-label text-on-surface-variant">Scaled Agile Inc.</div>
                     <div className="font-headline font-semibold text-base text-on-surface mt-0.5">SAFe® 6 SSM</div>
-                    <div className="text-[11px] text-primary mt-1 font-label">Credential ID: 2023</div>
+                    <div className="text-[11px] text-primary mt-1 font-label">Certified</div>
                   </div>
                   <div className="p-3 bg-surface-container-lowest rounded-lg shadow-sm">
                     <div className="text-xs font-label text-on-surface-variant">Engineering Base</div>
@@ -145,17 +141,17 @@ export default function HomePage() {
           <div className="mt-14 pt-10 grid grid-cols-2 md:grid-cols-4 gap-6 bg-surface-container-lowest p-6 sm:p-8 rounded-xl shadow-sm border border-outline-variant/15">
             <div className="flex flex-col space-y-1">
               <span className="font-label text-xs uppercase tracking-widest text-on-surface-variant">Team Scale</span>
-              <span className="font-headline text-3xl sm:text-4xl text-on-surface font-semibold">25+</span>
+              <span className="font-headline text-3xl sm:text-4xl text-on-surface font-semibold">3 squads</span>
               <span className="text-xs text-secondary font-body">Cross-functional engineers &amp; QA led</span>
             </div>
             <div className="flex flex-col space-y-1">
               <span className="font-label text-xs uppercase tracking-widest text-on-surface-variant">Predictability Lift</span>
-              <span className="font-headline text-3xl sm:text-4xl text-primary font-semibold">68% → 88%+</span>
+              <span className="font-headline text-3xl sm:text-4xl text-primary font-semibold">Improved</span>
               <span className="text-xs text-secondary font-body">Sprint goal achievement across quarters</span>
             </div>
             <div className="flex flex-col space-y-1">
               <span className="font-label text-xs uppercase tracking-widest text-on-surface-variant">Planning Efficiency</span>
-              <span className="font-headline text-3xl sm:text-4xl text-tertiary font-semibold">-30%</span>
+              <span className="font-headline text-3xl sm:text-4xl text-tertiary font-semibold">Lower</span>
               <span className="text-xs text-secondary font-body">Planning overhead via automated DoR</span>
             </div>
             <div className="flex flex-col space-y-1">
@@ -240,7 +236,7 @@ export default function HomePage() {
                     Balaji Palani combines <strong>4+ years of dedicated Agile delivery leadership</strong> with a foundational <strong>3+ years as a Frontend &amp; Cloud Engineer</strong> (React.js, AWS S3/Amplify/ECS, REST APIs). This technical literacy enables him to communicate seamlessly with architects, QA leads, and developers—diagnosing technical bottlenecks rather than treating sprint impediments as abstract tickets.
                   </p>
                   <p>
-                    Throughout his tenure across <strong>MITS Global Consulting</strong> (UK BFSI &amp; FinTech), <strong>Incedo Inc</strong> (Verizon Telecom Enterprise SAFe), and <strong>CDP360 Technologies</strong>, Balaji has scaled squads from 6 to 25+ engineers, instituted automated Jira Definition of Ready (DoR) gates, and maintained transparent Power BI delivery telemetry.
+                    Throughout his tenure across <strong>MITS Global Consulting</strong> (UK BFSI &amp; FinTech), <strong>Incedo Inc</strong> (Verizon Telecom Enterprise SAFe), and <strong>CDP360 Technologies</strong>, Balaji has scaled squads across programmes, instituted automated Jira Definition of Ready (DoR) gates, and maintained transparent Power BI delivery telemetry.
                   </p>
                 </div>
               </div>
@@ -320,24 +316,24 @@ export default function HomePage() {
                 <span className="px-2 py-0.5 rounded bg-primary/10 text-primary font-label text-xs font-bold">+20% Shift</span>
               </div>
               <div>
-                <div className="text-3xl font-headline font-semibold text-on-surface">68% → 88%+</div>
+                <div className="text-3xl font-headline font-semibold text-on-surface">Improved</div>
                 <div className="text-xs text-secondary mt-0.5">MITS Global Consulting • UK BFSI Programme</div>
               </div>
               <div className="w-full pt-2">
                 <div className="space-y-1.5">
                   <div className="flex justify-between text-[11px] font-label text-on-surface-variant">
                     <span>Baseline (Pre-Coaching)</span>
-                    <span>68%</span>
+                    <span>Before</span>
                   </div>
                   <div className="h-2 w-full bg-surface-container rounded-full overflow-hidden">
-                    <div className="h-full bg-secondary rounded-full" style={{ width: "68%" }}></div>
+                    <div className="h-full bg-secondary rounded-full" style={{ width: "55%" }}></div>
                   </div>
                   <div className="flex justify-between text-[11px] font-label text-primary font-semibold pt-1">
                     <span>Matured Squads</span>
-                    <span>88%+</span>
+                    <span>After</span>
                   </div>
                   <div className="h-2 w-full bg-surface-container rounded-full overflow-hidden">
-                    <div className="h-full bg-primary rounded-full" style={{ width: "88%" }}></div>
+                    <div className="h-full bg-primary rounded-full" style={{ width: "85%" }}></div>
                   </div>
                 </div>
               </div>
@@ -347,7 +343,7 @@ export default function HomePage() {
             <div className="bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-outline-variant/15 flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow">
               <div className="flex items-center justify-between">
                 <span className="font-label text-xs uppercase text-on-surface-variant font-medium">Planning Overhead</span>
-                <span className="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label text-xs font-bold">-30% Time</span>
+                <span className="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed font-label text-xs font-bold">Less time</span>
               </div>
               <div>
                 <div className="text-3xl font-headline font-semibold text-on-surface">Automated DoR</div>
@@ -369,7 +365,7 @@ export default function HomePage() {
                 <div className="text-xs text-secondary mt-0.5">Spillover reduction per sprint at CDP360</div>
               </div>
               <div className="p-3 bg-surface-container-low rounded-lg text-xs font-body text-on-surface-variant">
-                Slashed mid-sprint scope creep by 30% via clear acceptance criteria and relative story sizing.
+                Reduced mid-sprint scope creep via clear acceptance criteria and relative story sizing.
               </div>
             </div>
 
@@ -430,11 +426,11 @@ export default function HomePage() {
               <ul className="space-y-2 text-xs sm:text-sm text-on-surface-variant font-body">
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                  <span>Facilitated Agile delivery across 3 distributed Scrum teams (25+ engineers, QA, UI/UX) delivering digital banking releases.</span>
+                  <span>Facilitated Agile delivery across 3 distributed Scrum teams (engineers, QA, UI/UX) delivering digital banking releases.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
-                  <span>Raised sprint delivery predictability from 68% to 88% via structured retrospectives (4Ls, Sailboat) and blocker tracking.</span>
+                  <span>Improved sprint delivery predictability via structured retrospectives (4Ls, Sailboat) and blocker tracking.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />

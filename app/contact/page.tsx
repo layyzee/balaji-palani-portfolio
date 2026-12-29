@@ -90,10 +90,7 @@ export default function ContactPage() {
                 <div className="flex items-start gap-3">
                   <Phone className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                   <div>
-                    <strong className="text-on-surface block font-medium">Direct Phone / WhatsApp</strong>
-                    <a href="tel:+917540015522" className="text-on-surface hover:text-primary font-semibold">
-                      +91-7540015522
-                    </a>
+                    <strong className="text-on-surface block font-medium">Contact</strong>
                   </div>
                 </div>
 

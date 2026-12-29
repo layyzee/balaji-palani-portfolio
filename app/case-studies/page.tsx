@@ -86,20 +86,20 @@ export default function CaseStudiesPage() {
                 <div className="space-y-1.5">
                   <div className="flex justify-between text-xs font-label">
                     <span className="text-on-surface-variant">Baseline (Initial Ingestion)</span>
-                    <span className="font-semibold text-secondary">68% Completion</span>
+                    <span className="font-semibold text-secondary">Before</span>
                   </div>
                   <div className="h-3 w-full bg-surface-container-high rounded-full overflow-hidden">
-                    <div className="h-full bg-secondary rounded-full" style={{ width: "68%" }}></div>
+                    <div className="h-full bg-secondary rounded-full" style={{ width: "55%" }}></div>
                   </div>
                 </div>
 
                 <div className="space-y-1.5">
                   <div className="flex justify-between text-xs font-label">
                     <span className="text-primary font-semibold">Matured Squads (Consecutive Quarters)</span>
-                    <span className="font-bold text-primary">88%+ (+20% Shift)</span>
+                    <span className="font-bold text-primary">After</span>
                   </div>
                   <div className="h-3 w-full bg-surface-container-high rounded-full overflow-hidden">
-                    <div className="h-full bg-primary rounded-full" style={{ width: "88%" }}></div>
+                    <div className="h-full bg-primary rounded-full" style={{ width: "85%" }}></div>
                   </div>
                 </div>
               </div>
@@ -132,7 +132,7 @@ export default function CaseStudiesPage() {
               <div className="space-y-3 py-2 text-xs font-label">
                 <div className="p-3 bg-surface-container-low rounded-lg flex justify-between items-center">
                   <span className="text-on-surface-variant">Planning Cycle Overhead</span>
-                  <span className="font-bold text-primary text-sm">-30% Reduction</span>
+                  <span className="font-bold text-primary text-sm">Reduced</span>
                 </div>
                 <div className="p-3 bg-surface-container-low rounded-lg flex justify-between items-center">
                   <span className="text-on-surface-variant">Mid-Sprint Ambiguity</span>
@@ -210,7 +210,7 @@ export default function CaseStudiesPage() {
                 Stabilizing Predictability Across 3 Distributed Banking Squads
               </h2>
               <p className="font-label text-sm text-on-surface-variant uppercase tracking-wider">
-                MITS Global Consulting • Client: UK BFSI &amp; FinTech Programme • 25+ Engineers, QA &amp; Designers
+                MITS Global Consulting • Client: UK BFSI &amp; FinTech Programme • Engineers, QA &amp; Designers
               </p>
             </div>
 
@@ -236,7 +236,7 @@ export default function CaseStudiesPage() {
                 <ul className="space-y-3 text-sm font-body text-on-surface-variant">
                   <li className="flex items-start gap-2.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-error shrink-0 mt-2"></span>
-                    <span><strong>Low Delivery Predictability:</strong> Sprint goal fulfillment hovered around 68% due to constant scope modifications mid-sprint.</span>
+                    <span><strong>Low Delivery Predictability:</strong> Sprint goal fulfillment suffered due to constant scope modifications mid-sprint.</span>
                   </li>
                   <li className="flex items-start gap-2.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-error shrink-0 mt-2"></span>
@@ -291,14 +291,14 @@ export default function CaseStudiesPage() {
                   <div className="p-3 rounded-lg bg-surface-container-low space-y-0.5">
                     <div className="flex items-baseline justify-between">
                       <span className="font-label text-xs uppercase tracking-wider text-on-surface-variant">Predictability</span>
-                      <span className="font-headline text-xl font-bold text-primary">68% → 88%+</span>
+                      <span className="font-headline text-xl font-bold text-primary">Improved</span>
                     </div>
                     <p className="font-body text-xs text-on-surface-variant">Sustained predictability across 3 squads delivering digital banking channels.</p>
                   </div>
                   <div className="p-3 rounded-lg bg-surface-container-low space-y-0.5">
                     <div className="flex items-baseline justify-between">
                       <span className="font-label text-xs uppercase tracking-wider text-on-surface-variant">Planning Time</span>
-                      <span className="font-headline text-xl font-bold text-tertiary">−30% Overhead</span>
+                      <span className="font-headline text-xl font-bold text-tertiary">Lower overhead</span>
                     </div>
                     <p className="font-body text-xs text-on-surface-variant">Engineers spent less time arguing scope and more time coding testable increments.</p>
                   </div>
