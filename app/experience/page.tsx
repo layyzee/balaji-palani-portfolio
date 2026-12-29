@@ -59,11 +59,11 @@ const roles: Role[] = [
     badgeBg: "bg-primary-fixed",
     badgeText: "text-on-primary-fixed",
     metricLabel: "Predictability & Velocity Shift",
-    metricValue: "68% → 88%+",
+    metricValue: "Improved",
     metricSub: "Sprint goal achievement over consecutive quarters",
-    tags: ["UK BFSI & FinTech", "3 Distributed Squads (25+ Eng)", "Automated Jira DoR", "Power BI Dashboards"],
+    tags: ["UK BFSI & FinTech", "3 Distributed Squads", "Automated Jira DoR", "Power BI Dashboards"],
     description:
-      "Facilitated Agile delivery across 3 distributed cross-functional Scrum teams (25+ engineers, QA, and UI/UX designers) delivering critical digital banking channels and financial software releases under UK regulatory compliance.",
+      "Facilitated Agile delivery across 3 distributed cross-functional Scrum teams (engineers, QA, and UI/UX designers) delivering critical digital banking channels and financial software releases under UK regulatory compliance.",
     highlights: [
       {
         title: "Multi-Team Delivery Leadership",
@@ -73,12 +73,12 @@ const roles: Role[] = [
       {
         title: "Requirement Readiness & Process Flow",
         description:
-          "Implemented automated Definition of Ready (DoR) and Acceptance Criteria validation in Jira, reducing sprint planning cycle overhead by 30% and eliminating mid-sprint requirement ambiguity.",
+          "Implemented automated Definition of Ready (DoR) and Acceptance Criteria validation in Jira, reducing sprint planning cycle overhead and eliminating mid-sprint requirement ambiguity.",
       },
       {
         title: "Predictability & Velocity Stabilization",
         description:
-          "Raised sprint goal delivery predictability from 68% to 88% over consecutive quarters by introducing structured retrospectives (4Ls, Sailboat) and enforcing accountable impediment tracking.",
+          "Improved sprint goal delivery predictability over consecutive quarters by introducing structured retrospectives (4Ls, Sailboat) and enforcing accountable impediment tracking.",
       },
       {
         title: "Agile Coaching & Mentorship",
@@ -98,7 +98,7 @@ const roles: Role[] = [
     ],
     statBox: {
       label: "Cycle Overhead Reduction",
-      value: "-30%",
+      value: "Lower",
       sub: "Planning overhead eliminated via automated DoR",
     },
   },
@@ -190,7 +190,7 @@ const roles: Role[] = [
       {
         title: "Scope Stability & Story Quality",
         description:
-          "Collaborated with Product Owners to institute unambiguous Acceptance Criteria, slashing mid-sprint scope changes by 30% and reducing carried-forward spillover stories from 10 to under 3 per sprint.",
+          "Collaborated with Product Owners to institute unambiguous Acceptance Criteria, reducing mid-sprint scope changes and reducing carried-forward spillover stories from 10 to under 3 per sprint.",
       },
       {
         title: "Technical Barrier Elimination",

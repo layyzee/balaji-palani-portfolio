@@ -98,10 +98,6 @@ export default function CvModal({ isOpen, onClose }: CvModalProps) {
               </a>
             </div>
             <div className="flex items-center gap-2">
-              <Phone className="w-4 h-4 text-primary" />
-              <span className="font-medium text-on-surface">+91-7540015522</span>
-            </div>
-            <div className="flex items-center gap-2">
               <MapPin className="w-4 h-4 text-primary" />
               <span className="text-on-surface-variant">Mumbai, India (Open to Remote / Hybrid / Relocation)</span>
             </div>
@@ -124,7 +120,7 @@ export default function CvModal({ isOpen, onClose }: CvModalProps) {
               Professional Summary
             </h3>
             <p className="text-on-surface-variant leading-relaxed">
-              Certified Senior Scrum Master (<strong>CSM®</strong>, <strong>SAFe® 6 SSM</strong>) with <strong>7+ years of IT experience</strong>, combining 4+ years of dedicated Agile delivery leadership with a strong technical foundation in software engineering (React.js, AWS, REST APIs). Proven track record of orchestrating cross-functional teams (up to 25+ engineers) across BFSI, FinTech, and Telecom domains. Expert in facilitating Scrum and SAFe ceremonies, driving Agile Release Trains (ART), resolving complex cross-team dependencies, and raising sprint delivery predictability from ~68% to 88%+. Skilled in building automated Jira/Power BI delivery dashboards, coaching teams on story slicing (INVEST), and bridging technical engineering squads with executive business stakeholders.
+              Certified Senior Scrum Master (<strong>CSM®</strong>, <strong>SAFe® 6 SSM</strong>) with <strong>7+ years of IT experience</strong>, combining 4+ years of dedicated Agile delivery leadership with a strong technical foundation in software engineering (React.js, AWS, REST APIs). Proven track record of orchestrating cross-functional teams (multiple squads) across BFSI, FinTech, and Telecom domains. Expert in facilitating Scrum and SAFe ceremonies, driving Agile Release Trains (ART), resolving complex cross-team dependencies, and raising sprint delivery predictability from ~68% to 88%+. Skilled in building automated Jira/Power BI delivery dashboards, coaching teams on story slicing (INVEST), and bridging technical engineering squads with executive business stakeholders.
             </p>
           </div>
 
@@ -138,7 +134,7 @@ export default function CvModal({ isOpen, onClose }: CvModalProps) {
               <div className="p-4 rounded-xl bg-surface-container-low border border-outline-variant/20 flex items-start justify-between">
                 <div>
                   <h4 className="font-bold text-on-surface">Certified ScrumMaster® (CSM)</h4>
-                  <p className="text-xs text-on-surface-variant mt-0.5">Scrum Alliance • Credential ID: 2022</p>
+                  <p className="text-xs text-on-surface-variant mt-0.5">Scrum Alliance • Certified</p>
                 </div>
                 <span className="px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed text-[11px] font-bold font-label uppercase">
                   Active
@@ -147,7 +143,7 @@ export default function CvModal({ isOpen, onClose }: CvModalProps) {
               <div className="p-4 rounded-xl bg-surface-container-low border border-outline-variant/20 flex items-start justify-between">
                 <div>
                   <h4 className="font-bold text-on-surface">SAFe® 6 Scrum Master (SSM)</h4>
-                  <p className="text-xs text-on-surface-variant mt-0.5">Scaled Agile Inc. • Credential ID: 2023</p>
+                  <p className="text-xs text-on-surface-variant mt-0.5">Scaled Agile Inc. • Certified</p>
                 </div>
                 <span className="px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed text-[11px] font-bold font-label uppercase">
                   Active
@@ -234,13 +230,13 @@ export default function CvModal({ isOpen, onClose }: CvModalProps) {
               </div>
               <ul className="list-disc list-inside space-y-2 text-xs sm:text-sm text-on-surface-variant leading-relaxed">
                 <li>
-                  <strong>Multi-Team Delivery Leadership:</strong> Facilitated Agile delivery across 3 distributed cross-functional Scrum teams (25+ engineers, QA, and UI/UX designers) delivering critical digital banking and financial software releases.
+                  <strong>Multi-Team Delivery Leadership:</strong> Facilitated Agile delivery across 3 distributed cross-functional Scrum teams (engineers, QA, and UI/UX designers) delivering critical digital banking and financial software releases.
                 </li>
                 <li>
-                  <strong>Requirement Readiness &amp; Process Flow:</strong> Implemented automated Definition of Ready (DoR) and Acceptance Criteria validation in Jira, reducing sprint planning cycle overhead by 30% and eliminating mid-sprint requirement ambiguity.
+                  <strong>Requirement Readiness &amp; Process Flow:</strong> Implemented automated Definition of Ready (DoR) and Acceptance Criteria validation in Jira, reducing sprint planning cycle overhead and eliminating mid-sprint requirement ambiguity.
                 </li>
                 <li>
-                  <strong>Predictability &amp; Velocity Stabilization:</strong> Raised sprint goal delivery predictability from 68% to 88% over consecutive quarters by introducing structured retrospectives (4Ls, Sailboat) and enforcing accountable impediment tracking.
+                  <strong>Predictability &amp; Velocity Stabilization:</strong> Improved sprint goal delivery predictability over consecutive quarters by introducing structured retrospectives (4Ls, Sailboat) and enforcing accountable impediment tracking.
                 </li>
                 <li>
                   <strong>Agile Coaching &amp; Mentorship:</strong> Mentored 2 junior Scrum Masters on Agile maturity diagnostics, team health-check frameworks, and collaborative story point estimation techniques, driving sustainable team autonomy.
@@ -317,7 +313,7 @@ export default function CvModal({ isOpen, onClose }: CvModalProps) {
                   <strong>Workflow Optimization:</strong> Reconfigured Jira and Trello board workflows, transitions, and automated notification rules, eliminating communication friction and establishing clear stakeholder delivery visibility.
                 </li>
                 <li>
-                  <strong>Scope Stability &amp; Story Quality:</strong> Collaborated with Product Owners to institute unambiguous Acceptance Criteria, slashing mid-sprint scope changes by 30% and reducing carried-forward spillover stories from 10 to under 3 per sprint.
+                  <strong>Scope Stability &amp; Story Quality:</strong> Collaborated with Product Owners to institute unambiguous Acceptance Criteria, reducing mid-sprint scope changes and reducing carried-forward spillover stories from 10 to under 3 per sprint.
                 </li>
                 <li>
                   <strong>Technical Barrier Elimination:</strong> Leveraged software engineering background to help developers diagnose and resolve deployment bottlenecks across AWS cloud services (S3, Amplify, ECS) and React Native mobile builds.
